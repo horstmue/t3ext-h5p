@@ -135,7 +135,7 @@ class EditorController extends ActionController implements SingletonInterface
                 $this->h5pAjaxEditor->action(H5PEditorEndpoints::FILTER, $token, $libraryParameters);
                 exit;
                 break;
-            default;
+            default:
         }
 
         // Send the response
